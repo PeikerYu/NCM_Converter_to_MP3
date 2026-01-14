@@ -1,2 +1,2 @@
 # NCM_Converter_to_MP3
-将网易云下载的ncm格式一键拖动转换成mp3
+将网易云下载的ncm格式一键拖动到exe文件转换成mp3
